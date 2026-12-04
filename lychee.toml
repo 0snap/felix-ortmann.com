@@ -10,6 +10,4 @@ exclude = [
   '^https://scaleway\.com',
   # own domain: new pages only exist after deploy
   '^https://felix-ortmann\.com',
-  # 360learning (Scaleway certificates) outage since Nov 2026, remove once the platform works again
-  '^https://scaleway\.360learning\.com',
 ]

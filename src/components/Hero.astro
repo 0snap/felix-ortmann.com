@@ -13,12 +13,10 @@ import ScwBadgeFoundations from '../../images/scw_cert_badge.svg?url';
 import ScwBadgeNetwork from '../../images/scw_cert_badge_network.svg?url';
 import ScwBadgeKubernetes from '../../images/scw_cert_badge_k8s.svg?url';
 
-// verification pages on 360learning are down since Nov 2026; set to true once Scaleway has fixed them
-const linkCerts = false;
 const certs = [
-  {badge: ScwBadgeFoundations, label: 'Scaleway Cloud Certified – Foundations', href: 'https://scaleway.360learning.com/api/certification/6683200442465628'},
-  {badge: ScwBadgeNetwork, label: 'Scaleway Cloud Certified – Network', href: 'https://scaleway.360learning.com/api/certification/3912943105992750'},
-  {badge: ScwBadgeKubernetes, label: 'Scaleway Cloud Certified – Kubernetes', href: 'https://scaleway.360learning.com/api/certification/8235285587002283'},
+  {badge: ScwBadgeFoundations, label: 'Scaleway Cloud Certified – Foundations', href: '/certs/scw_foundations.pdf'},
+  {badge: ScwBadgeNetwork, label: 'Scaleway Cloud Certified – Network', href: '/certs/scw_network.pdf'},
+  {badge: ScwBadgeKubernetes, label: 'Scaleway Cloud Certified – Kubernetes', href: '/certs/scw_k8s.pdf'},
 ];
 ---
 <section class="hero">
@@ -48,9 +46,7 @@ const certs = [
         <p class="proof-label">{s.certified}</p>
         <div class="badges">
           {certs.map(({badge, label, href}) => (
-            linkCerts
-              ? <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}><img class="badge" src={badge} alt="" width="64" height="64" /></a>
-              : <img class="badge" src={badge} alt={label} title={label} width="64" height="64" />
+            <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}><img class="badge" src={badge} alt="" width="64" height="64" /></a>
           ))}
         </div>
       </div>
