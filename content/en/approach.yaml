@@ -1,0 +1,8 @@
+headline: How I work
+steps:
+  - title: Assess
+    text: A short review of your platform, team and goals. You get findings and a plan, written down as ADRs.
+  - title: Build
+    text: Hands-on, together with your team – IaC, GitOps and the platform pieces that matter first.
+  - title: Hand over
+    text: Documentation, runbooks and pairing, so your team runs the platform without me.

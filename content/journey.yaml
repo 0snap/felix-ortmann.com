@@ -1,0 +1,213 @@
+# journey data shared by all languages; texts per entry id live in content/<lang>/journey.yaml
+# from/to: "<season> <year>", season = spring | summer | fall | winter; to omitted for a single season
+# icons: keys from src/lib/icons.ts; open: true = expanded on page load
+journey:
+- id: gus
+  open: true
+  company: GUS Group
+  from: fall 2026
+  to: winter 2026
+  link: https://www.gus-group.com/
+  icons:
+  - kubernetes
+  - argocd
+  - helm
+  - bitbucket-ci
+  - opentofu
+  - kustomize
+  - gateway-api
+  - external-secrets
+  - vault
+  - cert-manager
+  - external-dns
+  - alloy
+  - stackit
+  - grafana
+  - docker
+  - rabbitmq
+  - linux
+- id: schwarz
+  open: true
+  company: Schwarz Digits (Industrial Edge Platform Team)
+  from: spring 2026
+  to: summer 2026
+  link: https://schwarz-digits.de/
+  icons:
+  - kubernetes
+  - argocd
+  - helm
+  - docker
+  - gitlab-ci
+  - azure-devops
+  - terraform
+  - opentofu
+  - crossplane
+  - capsule
+  - kyverno
+  - gateway-api
+  - external-secrets
+  - vault
+  - cert-manager
+  - external-dns
+  - alloy
+  - stackit
+  - grafana
+  - linux
+  - nginx
+- id: sabbatical
+  company: Sabbatical
+  from: spring 2025
+  to: spring 2026
+  icons:
+  - linux
+  - kubernetes
+  - scaleway
+- id: uni-assist
+  open: true
+  company: uni-assist e.V.
+  from: spring 2023
+  to: spring 2025
+  link: https://www.uni-assist.de/
+  icons:
+  - argocd
+  - docker
+  - gitlab-ci
+  - kubernetes
+  - scaleway
+  - terraform
+  - java
+  - php
+  - rabbitmq
+  - grafana
+  - linux
+  - nginx
+  - nodejs
+  - trivy
+- id: stackstream
+  company: Stackstream
+  from: fall 2022
+  to: winter 2022
+  link: https://www.stack-stream.com/
+  icons:
+  - argocd
+  - aws
+  - docker
+  - kubernetes
+  - gcp
+  - gitlab-ci
+  - go
+  - nodejs
+  - react
+  - terraform
+  - kafka
+  - python
+  - grafana
+  - linux
+  - trivy
+- id: walnut
+  company: Walnut.io
+  from: spring 2022
+  link: https://www.walnut.io/
+  icons:
+  - aws
+  - github-ci
+  - nodejs
+  - typescript
+  - kubernetes
+- id: bundesdruckerei
+  company: Bundesdruckerei
+  from: fall 2021
+  to: summer 2022
+  link: https://www.bundesdruckerei.de/en
+  icons:
+  - openshift
+  - helm
+  - linux
+  - kubernetes
+  - grafana
+  - nginx
+  - docker
+  - gitlab-ci
+- id: tenzir
+  company: Tenzir
+  from: fall 2019
+  to: summer 2021
+  link: https://tenzir.com
+  icons:
+  - python
+  - docker
+  - linux
+  - grafana
+  - kubernetes
+  - github-ci
+  - nginx
+  - elastic
+  - wireguard
+  - gcp
+  - react
+  - trivy
+- id: fraunhofer
+  company: Fraunhofer Institute Singapore
+  from: fall 2018
+  to: fall 2019
+  link: https://www.fraunhofer.sg/
+  icons:
+  - python
+  - go
+  - react
+  - linux
+  - docker
+  - kubernetes
+  - elastic
+  - grafana
+  - github-ci
+- id: moovel
+  company: Moovel Group
+  from: winter 2017
+  to: fall 2018
+  link: https://www.moovelus.com/
+  icons:
+  - aws
+  - docker
+  - java
+  - kotlin
+  - nodejs
+  - typescript
+  - elastic
+  - teamcity
+- id: joblift
+  company: Joblift
+  from: summer 2015
+  to: summer 2016
+  link: https://joblift.com/
+  icons:
+  - java
+  - docker
+  - kubernetes
+  - nginx
+  - react
+  - nodejs
+  - gcp
+  - rabbitmq
+  - linux
+  - grafana
+- id: sinnerschrader
+  company: SinnerSchrader
+  from: spring 2014
+  to: spring 2015
+  link: https://www.accenture.com/de/about/accenture-song-index
+  icons:
+  - java
+  - nodejs
+  - linux
+  - coffeescript
+- id: catworkx
+  company: catworkx
+  from: winter 2013
+  to: spring 2014
+  link: https://www.catworkx.com/
+  icons:
+  - java
+  - atlassian
+  - linux
+  - php

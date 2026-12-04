@@ -1,8 +1,10 @@
 ---
 import {contact} from '../lib/content';
+import {getLang, t} from '../lib/i18n';
 
 type Props = {title: string};
 const {title} = Astro.props;
+const s = t(getLang(Astro)).contactBlock;
 ---
 <div class="block">
   <h3>{title}</h3>
@@ -13,8 +15,8 @@ const {title} = Astro.props;
     {contact.country}
   </p>
   <p>
-    Phone: {contact.phone}<br />
-    Email: <a href={'mailto:' + contact.mail}>{contact.mail}</a>
+    {s.phone}: {contact.phone}<br />
+    {s.email}: <a href={'mailto:' + contact.mail}>{contact.mail}</a>
   </p>
-  <p>VAT ID pursuant to § 27a UStG: {contact.ustid}</p>
+  <p>{s.vat}: {contact.ustid}</p>
 </div>

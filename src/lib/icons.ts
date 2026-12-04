@@ -59,7 +59,7 @@ export const icons: Record<string, [string | null, string]> = {
   'vault': ['simple-icons:vault', 'Vault'],
   'trivy': ['simple-icons:trivy', 'Trivy'],
   'alloy': [null, 'Alloy'],
-  'capsule': [null, 'Capsule'],
+  'capsule': ['capsule', 'Capsule'],
   'cert-manager': [null, 'cert-manager'],
   'crossplane': [null, 'Crossplane'],
   'dex': [null, 'Dex'],
@@ -67,6 +67,6 @@ export const icons: Record<string, [string | null, string]> = {
   'external-secrets': [null, 'External Secrets'],
   'gateway-api': [null, 'Gateway API'],
   'kustomize': [null, 'Kustomize'],
-  'kyverno': [null, 'Kyverno'],
+  'kyverno': ['kyverno', 'Kyverno'],
   'stackit': ['stackit', 'STACKIT'],
 };

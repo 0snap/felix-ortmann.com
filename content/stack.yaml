@@ -1,21 +1,21 @@
-# current: tools in active use; icon = key from src/lib/icons.ts, omitted where no logo exists
+# current: tools in active use; de: German name where it differs; icon = key from src/lib/icons.ts, omitted where no logo exists
+# concept: true for practices rather than tools, shown as a plain tile without logo or monogram
 current:
   - name: Kubernetes
     items:
       - {name: Kubernetes, icon: kubernetes}
       - {name: Helm, icon: helm}
       - {name: Kustomize}
-      - {name: Kyverno}
       - {name: cert-manager}
       - {name: External Secrets}
       - {name: external-dns}
       - {name: Gateway API}
   - name: Multi-Tenancy & FinOps
     items:
-      - {name: Clastix Capsule}
-      - {name: Kyverno policies}
-      - {name: FinOps cost attribution}
-      - {name: Air-gapped edge}
+      - {name: Clastix Capsule, icon: capsule}
+      - {name: Kyverno, icon: kyverno}
+      - {name: FinOps cost attribution, de: FinOps-Kostenzuordnung, concept: true}
+      - {name: Air-gapped edge, de: Air-gapped Edge, concept: true}
   - name: Cloud
     items:
       - {name: STACKIT, icon: stackit}

@@ -1,0 +1,15 @@
+intro:
+- Ich bin Felix, Cloud- und Platform Engineer aus Hamburg.
+- Angefangen habe ich mit theoretischer Informatik und verteilten Systemen, danach habe ich viele Jahre Software geschrieben – Backend-Services, APIs und Tooling in Go, Python, Java und TypeScript. Kubernetes gehört seit 2015 dazu, kurz nach dem ersten Release.
+- Security kam unterwegs dazu – eine Masterarbeit zur Erkennung von Advanced Persistent Threats bei Fraunhofer Singapur, danach Blue Teaming und Threat Hunting bei Tenzir, wo ich <a href="https://github.com/tenzir/threatbus" target="_blank" rel="noopener noreferrer">Threat Bus</a> gebaut habe, eine Open-Source-Schicht zum Austausch von Threat Intelligence zwischen Security-Tools. Anschließend war ich SRE für staatliche Infrastruktur in Deutschland.
+key: 'Dieser Weg prägt, wie ich heute Plattformen baue: Betreibbarkeit, Isolation und Kosten sind von Anfang an Teil meiner Entwürfe – und das Team soll betreiben können, was ich übergebe, auch ohne mich.'
+outro:
+- Seit 2022 arbeite ich selbstständig, als Architekt und Engineer in einer Person – ich habe eine komplette Produktionsmigration zu Scaleway geleitet, Plattform-Grundlagen auf STACKIT aufgebaut und große Kubernetes-Umgebungen geprüft. Meine Arbeit ist AI-beschleunigt – im Rahmen der Richtlinien meiner Kunden; die Entscheidungen dahinter beruhen auf fünfzehn Jahren Erfahrung im Bauen und Betreiben von Systemen.
+highlights:
+  text: Highlights
+  bullets:
+  - M.Sc. Informatik, Universität Hamburg – 1,0, Jahrgangs- und Studiengangsbester
+  - Fraunhofer-Stipendium für das letzte Studienjahr an der NTU Singapur
+  - Zwei Auszeichnungen für Forschung zur APT-Erkennung (MINT-Award IT-Sicherheit des BfV, 1. Platz; CAST, 3. Platz)
+  - Seit über 15 Jahren Arch Linux als Daily Driver
+  - Deutsch (Muttersprache), Englisch (verhandlungssicher)

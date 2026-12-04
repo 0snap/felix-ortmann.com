@@ -1,0 +1,16 @@
+cases:
+- client: Schwarz Digits
+  title: Industrial Edge Platform
+  year: '2026'
+  text: Föderierte ArgoCD-Plattform auf STACKIT für viele interne Tenants, inklusive air-gapped Produktionswerke. Ich habe die FinOps-Strategie entworfen und Multi-Tenancy mit Capsule und Kyverno ohne Capsule Proxy umgesetzt, inklusive CLI-Self-Service.
+  result: Infrastrukturkosten im ersten Monat um fast 50 % gesenkt.
+- client: uni-assist
+  title: Migration zu Scaleway
+  year: 2023 – 2025
+  text: Legacy-Docker-Swarm on-premise, migriert in eine DSGVO-konforme Kubernetes-Landschaft nach CIS Controls v8. Führung eines 11-köpfigen Teams, Aufbau mit Terraform, ArgoCD und GitLab CI, Ablösung des Legacy-VPN durch mTLS-PKI mit AD-Integration.
+  result: Vollständige Produktionsmigration – Infrastruktur, Services, Daten – abgeschlossen.
+- client: GUS Group
+  title: Cloud-Start auf STACKIT
+  year: '2026'
+  text: 'Start bei null: OpenTofu- und ArgoCD-Grundlage (Hub-and-Spoke), SKE, Gateway API, External Secrets, cert-manager, Observability und Dashboards-as-Code. Auf der Plattform läuft der MCP-Server des Kunden für die Integration von AI-Agents.'
+  result: Plattform-Grundlage innerhalb von drei Monaten aufgebaut.

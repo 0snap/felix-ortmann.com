@@ -1,0 +1,8 @@
+headline: So arbeite ich
+steps:
+  - title: Analyse
+    text: Kurzes Review von Plattform, Team und Zielen. Sie bekommen Befunde und einen Plan, festgehalten als ADRs.
+  - title: Umsetzung
+    text: Hands-on und gemeinsam mit Ihrem Team – IaC, GitOps und die Plattform-Bausteine, die zuerst zählen.
+  - title: Übergabe
+    text: Dokumentation, Runbooks und Pairing, damit Ihr Team die Plattform ohne mich betreibt.

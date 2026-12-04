@@ -2,12 +2,19 @@
 import {Icon} from 'astro-icon/components';
 import {Image} from 'astro:assets';
 import profile from '../../images/profile.png';
-import {hero} from '../lib/content';
+import {content} from '../lib/content';
+import {getLang, t} from '../lib/i18n';
+const lang = getLang(Astro);
+const c = content(lang);
+const s = t(lang);
+const hero = c.hero;
 import EmailLink from './EmailLink.astro';
 import ScwBadgeFoundations from '../../images/scw_cert_badge.svg?url';
 import ScwBadgeNetwork from '../../images/scw_cert_badge_network.svg?url';
 import ScwBadgeKubernetes from '../../images/scw_cert_badge_k8s.svg?url';
 
+// verification pages on 360learning are down since Nov 2026; set to true once Scaleway has fixed them
+const linkCerts = false;
 const certs = [
   {badge: ScwBadgeFoundations, label: 'Scaleway Cloud Certified – Foundations', href: 'https://scaleway.360learning.com/api/certification/6683200442465628'},
   {badge: ScwBadgeNetwork, label: 'Scaleway Cloud Certified – Network', href: 'https://scaleway.360learning.com/api/certification/3912943105992750'},
@@ -32,18 +39,18 @@ const certs = [
 
     <div class="proof">
       <div>
-        <p class="proof-label">Worked with</p>
+        <p class="proof-label">{s.workedWith}</p>
         <p class="clients">
           {hero.clients.map((c, i) => <><span>{c}</span>{i < hero.clients.length - 1 && <span class="sep">·</span>}</>)}
         </p>
       </div>
       <div class="certs">
-        <p class="proof-label">Scaleway certified</p>
+        <p class="proof-label">{s.certified}</p>
         <div class="badges">
           {certs.map(({badge, label, href}) => (
-            <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
-              <img class="badge" src={badge} alt="" width="64" height="64" />
-            </a>
+            linkCerts
+              ? <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}><img class="badge" src={badge} alt="" width="64" height="64" /></a>
+              : <img class="badge" src={badge} alt={label} title={label} width="64" height="64" />
           ))}
         </div>
       </div>
@@ -52,16 +59,16 @@ const certs = [
 </section>
 
 <style>
-  .hero { padding-block: clamp(4rem, 12vw, 8rem) clamp(3rem, 8vw, 5rem); }
+  .hero { padding-block: clamp(2.5rem, 6vw, 4rem) clamp(3rem, 8vw, 5rem); }
   .intro { display: grid; grid-template-columns: 1fr 20rem; gap: 3rem; align-items: center; }
   .photo { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; border-radius: var(--radius); border: 1px solid var(--border); }
   @media (max-width: 760px) {
     .intro { grid-template-columns: 1fr; gap: 2rem; }
     .photo { order: -1; width: 9rem; aspect-ratio: 1; border-radius: 50%; }
   }
-  h1 { font-size: clamp(2.4rem, 6vw, 4.25rem); max-width: 18ch; letter-spacing: -0.03em; }
-  .lead { margin-top: 1.5rem; font-size: clamp(1.1rem, 2vw, 1.3rem); color: var(--muted); max-width: 42rem; }
-  .availability { margin-top: 2rem; display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 600; }
+  h1 { font-size: clamp(2.1rem, 4.4vw, 3.25rem); max-width: 22ch; letter-spacing: -0.03em; }
+  .lead { margin-top: 1.25rem; font-size: clamp(1.05rem, 1.8vw, 1.2rem); color: var(--muted); max-width: 44rem; }
+  .availability { margin-top: 1.5rem; display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 600; }
   .dot {
     width: 0.6rem; height: 0.6rem; border-radius: 50%;
     background: var(--ok);
@@ -70,8 +77,8 @@ const certs = [
   .actions { margin-top: 1.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 1.75rem; }
   .actions :global(.mail) { color: var(--text); font-weight: 500; }
   .proof {
-    margin-top: clamp(3rem, 8vw, 5rem);
-    padding-top: 2rem;
+    margin-top: clamp(2rem, 5vw, 3rem);
+    padding-top: 1.5rem;
     border-top: 1px solid var(--border);
     display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 2rem;
   }

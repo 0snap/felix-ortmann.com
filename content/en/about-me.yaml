@@ -4,11 +4,11 @@ intro:
   - Security came along the way – a master's thesis on detecting advanced persistent threats at Fraunhofer Singapore, then blue teaming and threat hunting at Tenzir, while building <a href="https://github.com/tenzir/threatbus" target="_blank" rel="noopener noreferrer">Threat Bus</a>, an open-source layer for sharing threat intelligence between security tools. After that, I worked as SRE for German government infrastructure.
 key: "That path shapes how I build platforms today: operability, isolation and cost are part of my designs from day one – and the team should be able to run what I hand over without me."
 outro:
-  - Since 2022 I have been working independently, as architect and hands-on engineer in one – I've led a full production migration to Scaleway, built platform foundations on STACKIT and reviewed large Kubernetes environments. My work is AI-accelerated; the decisions behind it rest on fifteen years of building and running systems.
+  - Since 2022 I have been working independently, as architect and hands-on engineer in one – I've led a full production migration to Scaleway, built platform foundations on STACKIT and reviewed large Kubernetes environments. My work is AI-accelerated – within each client's policies; the decisions behind it rest on fifteen years of building and running systems.
 highlights:
   text: Highlights
   bullets:
-    - M.Sc. Computer Science, University of Hamburg – 1.0, best of year
+    - M.Sc. Computer Science, University of Hamburg – 1.0, best in class and year
     - Fraunhofer stipend for the final year at NTU Singapore
     - Two awards for APT-detection research (BfV MINT Award, 1st place; CAST, 3rd place)
     - Arch Linux as daily driver for 15+ years

@@ -1,0 +1,7 @@
+services:
+- title: Platform Engineering & GitOps
+  text: 'Kubernetes-Plattformen, die sich betreiben lassen: ArgoCD Hub-and-Spoke, OpenTofu, Helm und Kustomize, Kyverno, Observability, Secrets und Zertifikate – vom ersten Cluster bis zur Übergabe.'
+- title: Migration in europäische Clouds
+  text: 'Von On-Premise oder Hyperscaler zu STACKIT oder Scaleway: Anbieterauswahl, Migrationsplan, Umsetzung hands-on, mit der DSGVO im Blick.'
+- title: Architektur-Reviews
+  text: 'Reviews von Kubernetes- und Cloud-Plattformen im ADR-Stil: Architektur, Betreibbarkeit, Mandantentrennung, Kosten und Delivery-Pipelines. Klare Befunde, priorisierte Empfehlungen.'

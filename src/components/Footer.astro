@@ -1,9 +1,14 @@
+---
+import {getLang, routes, t} from '../lib/i18n';
+const lang = getLang(Astro);
+const s = t(lang).footer;
+---
 <footer>
   <div class="wrap inner">
-    <a href="/">© {new Date().getFullYear()} Felix Ortmann</a>
-    <nav aria-label="Legal">
-      <a href="/imprint/">Imprint</a>
-      <a href="/privacy-policy/">Privacy Policy</a>
+    <a href={routes.home[lang]}>© {new Date().getFullYear()} Felix Ortmann</a>
+    <nav aria-label={s.label}>
+      <a href={routes.imprint[lang]}>{s.imprint}</a>
+      <a href={routes.privacy[lang]}>{s.privacy}</a>
     </nav>
   </div>
 </footer>

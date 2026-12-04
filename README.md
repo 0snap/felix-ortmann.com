@@ -2,7 +2,7 @@
 
 This is a personal project for my webpage [felix-ortmann.com](https://felix-ortmann.com). It's a very minimal setup and focuses on easy implementation and hosting.
 
-The site is built with [Astro](https://astro.build/) and plain CSS. Content lives in `content/*.yaml`, icons come from [Iconify](https://icon-sets.iconify.design/) via `src/lib/icons.ts`.
+The site is built with [Astro](https://astro.build/) and plain CSS. English lives at `/`, German at `/de/`. Content shared by both languages is in `content/*.yaml` (journey data, stack, contact), texts per language in `content/en/` and `content/de/`, UI strings and routes in `src/lib/i18n.ts`. A journey entry missing in one language fails the build. Icons come from [Iconify](https://icon-sets.iconify.design/) via `src/lib/icons.ts`.
 
 - `nvm use && npm install`
 - `npm run dev` - local dev server

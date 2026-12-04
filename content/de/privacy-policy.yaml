@@ -1,0 +1,19 @@
+headline: Datenschutzerklärung
+controller_headline: Verantwortlicher (Art. 4 Nr. 7 DSGVO)
+disclaimer:
+- Diese Datenschutzerklärung erläutert, welche personenbezogenen Daten beim Besuch dieser Website oder bei einer Kontaktaufnahme verarbeitet werden, zu welchem Zweck und welche Rechte Sie nach der Datenschutz-Grundverordnung (DSGVO) haben.
+- 'Kurz gesagt: Diese Website setzt keine Cookies, nutzt weder Analyse- noch Tracking-Tools und bindet keine Inhalte Dritter ein. Schriften und Icons werden von dieser Website selbst ausgeliefert.'
+- 'Stand: November 2026.'
+paragraphs:
+- title: Hosting und Server-Logs
+  text: Diese Website wird bei <a target="_blank" rel="noopener noreferrer" href="https://pages.github.com/">GitHub Pages</a> gehostet, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Website verarbeitet GitHub technische Zugriffsdaten wie Ihre IP-Adresse, Datum und Uhrzeit des Abrufs, die aufgerufene Seite, die verweisende Seite und den User-Agent Ihres Browsers. Das ist erforderlich, um die Website auszuliefern und ihre Sicherheit und Stabilität zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer zuverlässigen und sicheren Website). Dabei werden Daten in die USA übermittelt; GitHub nimmt nach eigenen Angaben am EU-U.S. Data Privacy Framework teil. Wie lange GitHub diese Daten speichert, liegt außerhalb meines Einflusses. Details finden Sie in der <a target="_blank" rel="noopener noreferrer" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.
+- title: Kontakt per E-Mail
+  text: Wenn Sie mir eine E-Mail schreiben, verarbeite ich die übermittelten Daten (z. B. Ihren Namen, Ihre E-Mail-Adresse und den Inhalt Ihrer Nachricht), um Ihre Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn Ihre Anfrage mit einem Vertrag oder dessen Anbahnung zusammenhängt, andernfalls Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung von Anfragen). Meine E-Mails werden bei Google Workspace gehostet, einem Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, die sie in meinem Auftrag auf Grundlage eines Vertrags zur Auftragsverarbeitung (Art. 28 DSGVO) verarbeitet. Dabei können Daten an die Google LLC in den USA übermittelt werden; Google nimmt am EU-U.S. Data Privacy Framework teil. Ich lösche die Daten, sobald sie nicht mehr benötigt werden, sofern keine gesetzlichen Aufbewahrungspflichten, etwa nach Steuerrecht, entgegenstehen.
+- title: Links auf andere Websites
+  text: Diese Website verlinkt auf externe Profile (LinkedIn, Malt, freelancermap, GitHub) und Zertifikatsseiten. Daten werden an diese Dienste erst übertragen, wenn Sie einen Link anklicken. Ab dann gilt die Datenschutzerklärung des jeweiligen Anbieters.
+- title: Ihre Rechte
+  text: Sie haben das Recht auf Auskunft über Ihre personenbezogenen Daten (Art. 15 DSGVO), auf Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20). Soweit die Verarbeitung auf Art. 6 Abs. 1 lit. f DSGVO beruht, können Sie ihr jederzeit aus Gründen, die sich aus Ihrer besonderen Situation ergeben, widersprechen (Art. 21). Zur Ausübung Ihrer Rechte genügt eine Nachricht an die oben genannten Kontaktdaten.
+- title: Beschwerderecht bei einer Aufsichtsbehörde
+  text: Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Für mich zuständig ist der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit, Ludwig-Erhard-Straße 22, 20459 Hamburg.
+- title: Keine automatisierten Entscheidungen
+  text: Ich nutze weder automatisierte Entscheidungsfindung noch Profiling. Sie sind nicht verpflichtet, personenbezogene Daten bereitzustellen; ohne sie kann ich eine Anfrage allerdings nicht beantworten.

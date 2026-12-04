@@ -2,9 +2,11 @@
 // schema.org Person data for search engines, built from the same content as the page
 import {getImage} from 'astro:assets';
 import profile from '../../images/profile.png';
-import {hero, stack} from '../lib/content';
+import {content} from '../lib/content';
+import {getLang} from '../lib/i18n';
 import {site} from '../lib/site';
 
+const {hero, stack} = content(getLang(Astro));
 const photo = await getImage({src: profile, width: 720, format: 'webp'});
 
 const person = {

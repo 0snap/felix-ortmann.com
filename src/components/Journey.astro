@@ -2,12 +2,14 @@
 import {Icon} from 'astro-icon/components';
 import TechIcon from './TechIcon.astro';
 import {icons} from '../lib/icons';
-import {cv, type CvEntryData} from '../lib/content';
+import {content} from '../lib/content';
+import {getLang, t} from '../lib/i18n';
 
-const startYear = (e: CvEntryData) => Number(e.duration.match(/\d{4}/)?.[0] ?? 0);
-const recent = cv.journey.filter((e) => startYear(e) >= 2017);
-const earlier = cv.journey.filter((e) => startYear(e) < 2017);
-const openByDefault = 4;
+const lang = getLang(Astro);
+const s = t(lang).journey;
+const journey = content(lang).journey;
+const recent = journey.filter((e) => e.startYear >= 2017);
+const earlier = journey.filter((e) => e.startYear < 2017);
 const logos = (keys: string[]) => keys.filter((k) => icons[k]?.[0]).sort();
 const tags = (keys: string[]) => keys.filter((k) => icons[k] && !icons[k][0]).map((k) => icons[k][1]).sort((a, b) => a.localeCompare(b));
 // content may contain HTML (links); encode bare ampersands so the output stays valid
@@ -16,16 +18,16 @@ const html = (s: string) => s.replace(/&(?![a-zA-Z]+;|#\d+;)/g, '&amp;');
 <section class="section" id="journey">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Journey</p>
-      <h2>Where I've worked</h2>
+      <p class="eyebrow">{s.eyebrow}</p>
+      <h2>{s.headline}</h2>
     </div>
 
-    {[{entries: recent, label: null}, {entries: earlier, label: 'Earlier'}].map(({entries, label}) => {
+    {[{entries: recent, label: null}, {entries: earlier, label: s.earlier}].map(({entries, label}) => {
       const list = (
         <ol>
-          {entries.map((e, i) => (
+          {entries.map((e) => (
             <li>
-              <details open={!label && i < openByDefault}>
+              <details open={!label && e.open}>
                 <summary>
                   <span class="duration" set:html={e.duration} />
                   <span class="who">
@@ -74,6 +76,9 @@ const html = (s: string) => s.replace(/&(?![a-zA-Z]+;|#\d+;)/g, '&amp;');
   :global(.chevron) { color: var(--muted); transition: transform 150ms; align-self: center; }
   details[open] > summary :global(.chevron) { transform: rotate(180deg); }
   .body { padding: 0 0 1.5rem 15rem; }
+  /* German seasons are longer (Frühjahr 2023 — Frühjahr 2025) */
+  :global(:lang(de)) summary { grid-template-columns: 15.5rem 1fr auto; }
+  :global(:lang(de)) .body { padding-left: 17.5rem; }
   .bullets { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.35rem; }
   .bullets :global(ol) { border: 0; padding-left: 1.2rem; list-style: decimal; }
   .bullets :global(ol li) { border: 0; }
@@ -84,8 +89,8 @@ const html = (s: string) => s.replace(/&(?![a-zA-Z]+;|#\d+;)/g, '&amp;');
   .earlier-summary { display: flex; gap: 0.5rem; font-weight: 600; color: var(--muted); padding: 0.5rem 0; }
   .earlier[open] > .earlier-summary :global(.chevron) { transform: rotate(180deg); }
   @media (max-width: 760px) {
-    summary { grid-template-columns: 1fr auto; }
+    summary, :global(:lang(de)) summary { grid-template-columns: 1fr auto; }
     .duration { grid-column: 1 / -1; }
-    .body { padding-left: 0; }
+    .body, :global(:lang(de)) .body { padding-left: 0; }
   }
 </style>

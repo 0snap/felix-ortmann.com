@@ -1,0 +1,91 @@
+# Werdegang-Texte, Schlüssel = Eintrags-IDs aus content/journey.yaml
+gus:
+  jobTitle: Cloud Engineer
+  description:
+  - Begleitung des Kunden beim Start seiner Cloud Journey auf der souveränen EU-Plattform <a href="https://stackit.com/de" target="_blank" rel="noopener noreferrer">STACKIT</a>.
+  - Aufbau der IaC- & GitOps-Grundlage mit OpenTofu und ArgoCD (Hub-and-Spoke), inklusive CI-Pipelines.
+  - Bereitstellung der Kubernetes-Plattform für den MCP-Server des Kunden zur Integration von AI-Agents.
+  - 'Aufbau der Plattform-Grundlagen für eine moderne, ganzheitliche Cloud-Umgebung: Kubernetes SKE, External Secrets, TLS-Zertifikatsmanagement, Gateway API, DNS & Routing, Observability-Grundlagen (Alloy, k8s-monitoring), Dashboards-as-Code.'
+schwarz:
+  jobTitle: Cloud Architect
+  description:
+  - 'Platform Engineering im Industrial-Edge-Platform-Team: föderierte ArgoCD-Architektur auf <a href="https://stackit.com/de" target="_blank" rel="noopener noreferrer">STACKIT</a> für eine große interne Kundenbasis im gesamten Schwarz-Ökosystem.'
+  - 'Entwurf der FinOps-Strategie für alle internen Tenants: Kubernetes-native Kostenzuordnung über Labels und Metadaten, Grafana-Dashboards.'
+  - Senkung der Infrastrukturkosten um fast 50 % im ersten Monat durch optimierten Ressourcenverbrauch der ArgoCD-Plattform, ohne Performance-Einbußen.
+  - Kubernetes-Multi-Tenancy mit Clastix Capsule und Kyverno-Policies, ohne Capsule Proxy, inklusive CLI-Self-Service für Tenants.
+  - Deployments in air-gapped Produktionswerke sowie klassische Cloud-Workloads über die zentrale GitOps-Plattform.
+  - Performance-Engineering für ArgoCD, dabei Identifikation kritischer Probleme in der verschachtelten Helm-Chart-Architektur.
+  - Security- und Architektur-Reviews der Private-Cloud- und Industrial-Edge-Kubernetes-Umgebungen im ADR-Stil.
+sabbatical:
+  jobTitle: Auszeit
+  description:
+  - Auszeit; Scaleway Cloud Certified – Foundations & Kubernetes.
+uni-assist:
+  jobTitle: Projektleitung Cloud-Migration
+  description:
+  - 'Projektleitung „Cloud-Migration“: Umzug der On-Premise-Produktionsumgebung zu <a href="https://scaleway.com" target="_blank" rel="noopener noreferrer">Scaleway</a>.'
+  - Führung eines 11-köpfigen agilen Teams mit Kanban.
+  - Mehrstufiger Migrationsplan für Infrastruktur, Services und Daten.
+  - Architektur der DSGVO-konformen Cloud-Landschaft und Deployment-Strecke.
+  - Hands-on-Aufbau der Cloud-Umgebung mit Terraform, GitLab und ArgoCD.
+stackstream:
+  jobTitle: Full Stack Go Developer
+  description:
+  - Betrieb von Multi-Cloud-Umgebungen (GCP & AWS) mit Terraform und ArgoCD.
+  - Entwicklung und Wartung von Microservices in Golang in einer Kafka-basierten Architektur.
+  - Umsetzung von Frontend-Features in modernem React.
+  - Wartung eines monolithischen Legacy-Python-Projekts.
+walnut:
+  jobTitle: Berater Infrastruktur-Optimierung
+  description:
+  - Reviews der AWS-Infrastruktur mit Berichten zu Verbesserungspotenzialen.
+  - 'Überarbeitung der GitHub-CI/CD: 50 % schnellere Auslieferung einer Elixir-Codebasis.'
+bundesdruckerei:
+  jobTitle: Site Reliability Engineer
+  description:
+  - Sicherstellung von SLOs und SLAs für kritische staatliche Infrastrukturdienste.
+  - Bewertung des Reifegrads von Projekten als Grundlage für den Go-live.
+  - CI/CD und optimierte Deployment-Prozesse mit GitLab-Pipelines.
+  - Service-übergreifende Deployment-Strategien mit Helm-Libraries.
+tenzir:
+  jobTitle: Blue Team Engineer
+  description:
+  - Konzeption, Entwicklung und Pflege von <a href="https://github.com/tenzir/threatbus" target="_blank" rel="noopener noreferrer">Threat Bus</a>, einem Open-Source-Layer zur Verteilung von Threat Intelligence.
+  - Gemeinsames Projekt mit einem Partnerunternehmen, das mehreren Fortune-500-Unternehmen den Einsatz unserer Produkte für retrospektives Intelligence-Matching ermöglichte.
+  - Architektur und Umsetzung des Netzwerk-Setups für den Fernzugriff auf Appliances.
+  - Betrieb und Security-Monitoring aller IT-Infrastrukturen, inhouse und beim Kunden vor Ort (Kubernetes, VPN).
+  - Threat Hunting in Kundennetzwerken mit zweiwöchentlichen Security-Reports.
+  - CI/CD mit GitHub Actions.
+fraunhofer:
+  jobTitle: Research Engineer
+  description:
+  - Wissenschaftliche Forschung in der Cyber-Security-Abteilung des Fraunhofer-Instituts Singapur.
+  - "Entwicklung neuer Ideen und Algorithmen sowie Prototypen für:\n<ol>\n  <li> Erkennung von Advanced Persistent Threats in Unternehmensnetzwerken.</li>\n  <li> Korrelation von IDS-Alerts und Blue-Team-Automatisierung.</li>\n</ol>\n"
+  - Zwei Preise für innovative Exzellenz in der Cyber-Security-Branche.
+moovel:
+  jobTitle: Backend & DevOps Engineer
+  note: später REACH NOW, Daimler & BMW
+  description:
+  - Bereitstellung und Pflege von Infrastructure as Code auf AWS für urbane Mobilitätsdienste in mehreren deutschen Städten.
+  - Mitarbeit an der Architektur der AWS-Cloud-Landschaft.
+  - CI/CD mit TeamCity für ein komplettes Engineering-Squad.
+  - Konzeption, Umsetzung und Wartung von Backend-Microservices.
+  - Entwicklung einer Auto-Suggest-Suche für Geokoordinaten und Ortsdaten.
+joblift:
+  jobTitle: Fullstack Engineer
+  description:
+  - Einführung von Kubernetes im Team und Begleitung der Adoption direkt nach dem Release auf GCP.
+  - Bereitstellung und Pflege von Infrastructure as Code auf GCP, CI/CD mit Jenkins.
+  - Wesentliche Mitarbeit an der Architektur der GCP-Cloud-Landschaft.
+  - Planung, Umsetzung und Wartung von Backend- und Frontend-Microservices.
+sinnerschrader:
+  jobTitle: Backend Engineer
+  note: heute Accenture Song
+  description:
+  - Stack-übergreifende Arbeit an einem neuen Concept-Brand-Shop für ein internationales Schweizer Handelsunternehmen.
+  - Umsetzung von Webshop-Komponenten mit dem Hybris-Framework.
+catworkx:
+  jobTitle: Plugin Engineer
+  description:
+  - Entwicklung von Plugins für Atlassian Jira und Confluence.
+  - Integration des LDAP-/AD-Kontaktexports in Atlassian-Produkte.
